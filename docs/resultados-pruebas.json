@@ -1,0 +1,74 @@
+{
+  "jest_rtl": {
+    "tests_passed": 10,
+    "coverage": {
+      "lines": {
+        "total": 95,
+        "covered": 94,
+        "skipped": 0,
+        "pct": 98.94
+      },
+      "statements": {
+        "total": 125,
+        "covered": 124,
+        "skipped": 0,
+        "pct": 99.2
+      },
+      "functions": {
+        "total": 57,
+        "covered": 55,
+        "skipped": 0,
+        "pct": 96.49
+      },
+      "branches": {
+        "total": 99,
+        "covered": 97,
+        "skipped": 0,
+        "pct": 97.97
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": "Unknown"
+      }
+    }
+  },
+  "cypress": {
+    "tests_passed": 5,
+    "coverage": {
+      "lines": {
+        "total": 114,
+        "covered": 113,
+        "skipped": 0,
+        "pct": 99.12
+      },
+      "statements": {
+        "total": 153,
+        "covered": 151,
+        "skipped": 0,
+        "pct": 98.69
+      },
+      "functions": {
+        "total": 61,
+        "covered": 60,
+        "skipped": 0,
+        "pct": 98.36
+      },
+      "branches": {
+        "total": 86,
+        "covered": 82,
+        "skipped": 0,
+        "pct": 95.34
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": "Unknown"
+      }
+    }
+  },
+  "eslint": "passed",
+  "vite_build": "passed"
+}
