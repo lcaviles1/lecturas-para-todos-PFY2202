@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-paper font-sans text-ink antialiased; }
+  :focus-visible { outline: 3px solid #b44c28; outline-offset: 3px; }
+}
+@layer components {
+  .site-width { @apply mx-auto w-full max-w-[1340px] px-4 md:px-8; }
+  .brand-mark { @apply grid h-9 w-9 place-content-center rounded-md border border-[#859b8a] font-display text-[0.7rem] font-bold; display:flex; align-items:center; gap:1px; }
+  .eyebrow { @apply text-[0.68rem] font-bold uppercase tracking-[0.19em]; }
+  .field-label { @apply grid gap-1.5 text-sm font-semibold; }
+  .field { @apply min-h-11 w-full rounded-lg border border-[#bdcabd] bg-cream px-3 text-sm font-normal text-ink; }
+  .text-link { @apply font-semibold text-leaf underline decoration-[#8aa396] decoration-[1px] underline-offset-[3px] hover:decoration-leaf; }
+  .button { @apply rounded-lg bg-leaf px-4 py-2.5 text-sm font-semibold text-cream hover:bg-pine; }
+  .hero { position:relative; isolation:isolate; background:radial-gradient(ellipse at 95% 10%,#305545,#14372e 70%); }
+  .shelf { position:absolute; bottom:-1.3rem; right:3%; width: min(34vw,390px); height:15rem; display:flex; align-items:flex-end; justify-content:center; gap:0.45rem; opacity:.24; transform:rotate(-11deg); mask-image:linear-gradient(90deg,transparent, black 21%); }
+  .shelf i { display:block; width:15%; height:82%; border:1px solid #e0d5ab; border-radius:5px 5px 1px 1px; background:repeating-linear-gradient(0deg,transparent 0 19%, #ead6a245 19% 20%,transparent 20% 32%); }
+  .shelf i:nth-child(2) { height:97%; background-color:#7d8d63; }
+  .shelf i:nth-child(3) { height:67%; background-color:#b8945b; }
+  .shelf i:nth-child(4) { height:90%; }
+  .shelf i:nth-child(5) { height:75%; transform:rotate(11deg); transform-origin:50% 100%; background-color:#9e7c60; }
+  .cover { position:relative; isolation:isolate; color:#fff8e0; background:var(--cover); width:4.15rem; height:5.5rem; flex:none; overflow:hidden; border-radius:.2rem .35rem .35rem .2rem; border-left:.24rem solid #264138; padding:.6rem .32rem; font-size:.72rem; line-height:1.13; box-shadow:2px 3px 0 #d0d8cb; }
+  .cover-ring { position:absolute; left:1rem; top:1.85rem; width:3.8rem; aspect-ratio:1; border-radius:50%; border:1px solid #f7e9ad80; box-shadow:0 0 0 .32rem #e8dca225,0 0 0 .66rem #eadc9422; }
+  .cover-line { position:absolute; bottom:.42rem; left:.34rem; width:1.05rem; height:1px; background:#f3dbab; }
+}
+@media(max-width:639px) {
+  .shelf { opacity:.15; right:-10%; width:57vw; }
+}
