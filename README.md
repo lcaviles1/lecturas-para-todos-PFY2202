@@ -1,5 +1,4 @@
-# Lecturas para Todos
-
+cvbnm ,.]{… nb
 Evaluación Final Transversal · Desarrollo Frontend II (PFY2202) · Semana 9, Forma B  
 **Lucas Avilés Arias**
 
@@ -65,10 +64,10 @@ npm run test:e2e
 3. Vuelve al catálogo: el filtro sigue activo. Límpialo. Selecciona Poesía; «Un cielo bajo la tinta» tiene 0 disponibles y desaparece al marcar «Solo disponibles».
 4. Cambia a una pantalla móvil y abre la lista de lectores. Verifica el uso desde el teclado o el control táctil.
 
-**Uso de IA:** ChatGPT asistió en el diseño e implementación del prototipo y las pruebas automatizadas.
+
 
 ## Resultados verificados
 
 Jest y React Testing Library: 10 pruebas, 98,94 % de cobertura de líneas. Cypress: 5 pruebas, 99,12 % de líneas. ESLint y compilación exitosos. La cobertura corresponde a las unidades instrumentadas del frontend; los totales y métricas restantes están en docs/resultados-pruebas.json.
 
-Se utilizó asistencia de IA para construir, revisar y probar el proyecto.
+
