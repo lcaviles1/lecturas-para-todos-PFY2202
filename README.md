@@ -1,4 +1,4 @@
-cvbnm ,.]{… nb
+
 Evaluación Final Transversal · Desarrollo Frontend II (PFY2202) · Semana 9, Forma B  
 **Lucas Avilés Arias**
 
